@@ -18,7 +18,7 @@ const button = createDOMElement();
 
 function handleClick(Event){
 
-    console.log("Button clicked!");
+    console.log("Button Clicked!");
     // button.removeEventListener("click",() => {
     //     console.log("Button clicked!");
     // });
