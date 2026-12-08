@@ -21,7 +21,7 @@ const server = http.createServer((req, res) => {
         req.on('end', () => {
             const newuser = JSON.parse(body);
             userdata.push(newuser);
-            res.end('User created successfully');
+            res.end('User Created Successfully');
         });
     }
     
@@ -39,10 +39,10 @@ const server = http.createServer((req, res) => {
                     name:updatedData.name,
                 }
                 userdata[index] = newdata;
-                res.end('Data updated successfully');
+                res.end('Data Updated successfully');
             } else {
                 res.statusCode = 404;
-                res.end('User not found');
+                res.end('User Bot found');
             }
         });
     }
