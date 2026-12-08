@@ -35,7 +35,7 @@ app.get("/", (req, res) => {
 
 app.post("/api/signup", (req, res) => {
 
-    console.log("Signup data received:");
+    console.log("Signup Data Received:");
     console.log(req.body);
 
     const { name, email, password } = req.body;
@@ -45,7 +45,7 @@ app.post("/api/signup", (req, res) => {
     if (!name || !email || !password) {
 
         return res.status(400).json({
-            message: "All fields are required"
+            message: "All Fields are Required"
         });
 
     }
@@ -60,7 +60,7 @@ app.post("/api/signup", (req, res) => {
     if (existingUser) {
 
         return res.status(400).json({
-            message: "User already exists"
+            message: "User Already Exists"
         });
 
     }
