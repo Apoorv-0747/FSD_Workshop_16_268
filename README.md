@@ -1,20 +1,45 @@
-<<<<<<< HEAD
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
 # FSD_Workshop_16_268
->>>>>>> 2db5858e7e03d1c0a20202af22d56eb8188c5fe3
+
+This repository contains my Full Stack Development (FSD) workshop assignments, backend labs, frontend practice, and projects.
+
+## Repository Contents
+
+- Assignments
+- Backend Labs
+- React + Vite Frontend
+- Student Management System
+- FSD Workshop Practice
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- React
+- Node.js
+- Express.js
+- Vite
+
+## Frontend Setup
+
+Navigate to the frontend project folder:
+
+```bash
+cd FSD_Workshop_16_268/frontend/my-react-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Author
+
+Apoorv Verma
