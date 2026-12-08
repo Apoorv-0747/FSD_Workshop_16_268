@@ -6,9 +6,9 @@ const filePath = "data.txt";
 async function createFile(content) {
     try {
         await fs.writeFile(filePath, content);
-        console.log("File created successfully");
+        console.log("File Created successfully");
     } catch (error) {
-        console.log("Error creating file:", error);
+        console.log("Error Creating File:", error);
     }
 }
 
@@ -18,7 +18,7 @@ async function readFile() {
         const data = await fs.readFile(filePath, "utf-8");
         console.log(data);
     } catch (error) {
-        console.log("Error reading file:", error);
+        console.log("Error Reading File:", error);
     }
 }
 
