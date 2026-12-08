@@ -21,7 +21,7 @@ function read (){
 
 
 const newUserData ={
-    name: "Anupam",
+    name: "Apoorv",
     age: 20,
     
 }
