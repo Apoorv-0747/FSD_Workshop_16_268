@@ -6,10 +6,10 @@ const server=http.createServer((req,res)=>{
     const url=req.url;
     const method=req.method;
     if(url=="/msg" && method == "GET"){
-        res.end("This is welcome message from server");
+        res.end("This is Welcome Message from Server");
     }
     else if(url=="/sys" && method == "GET"){
-        res.end("This is system information");
+        res.end("This is System Information");
     }
     else if(url.startsWith("/delete") && method=="DELETE"){
         res.end("This is delete request");
