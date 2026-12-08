@@ -25,7 +25,7 @@ const server = http.createServer((req, res) => {
         req.on('end', () => {
             const newData = JSON.parse(body);
             userdata.push(newData);
-            res.end('Data added successfully');
+            res.end('Data Added successfully');
         });
     }
 
@@ -46,7 +46,7 @@ const server = http.createServer((req, res) => {
                 res.end('Data updated successfully');
             } else {
                 res.statusCode = 404;
-                res.end('User not found');
+                res.end('User Not found');
             }
         });
     }
@@ -54,7 +54,7 @@ const server = http.createServer((req, res) => {
         const index = parseInt(req.url.split('/')[2]);
         if (index >= 0 && index < userdata.length) {
             userdata.splice(index, 1);
-            res.end('Data deleted successfully');
+            res.end('Data Deleted successfully');
         } else {
             res.statusCode = 404;
             res.end('User not found');
