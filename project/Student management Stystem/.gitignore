@@ -1,0 +1,6 @@
+node_modules/
+dist/
+backened/data/students.json
+.env
+.DS_Store
+*.log
